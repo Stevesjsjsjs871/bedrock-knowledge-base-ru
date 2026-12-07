@@ -1,7 +1,29 @@
 {
   "source": "https://github.com/Mojang/bedrock-samples",
-  "generated_at": "2026-11-30T17:23:17+00:00",
+  "generated_at": "2026-12-07T17:29:46+00:00",
   "releases": [
+    {
+      "tag": "v1.27.0.20-preview",
+      "name": "v1.27.0.20-preview",
+      "published_at": "2026-12-02T22:48:57Z",
+      "is_prerelease": true,
+      "is_draft": false,
+      "html_url": "https://github.com/Mojang/bedrock-samples/releases/tag/v1.27.0.20-preview",
+      "assets": {
+        "full": {
+          "name": "bedrock-samples-v1.27.0.20-preview-full.zip",
+          "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.27.0.20-preview/bedrock-samples-v1.27.0.20-preview-full.zip",
+          "size_bytes": 167724413,
+          "download_count": 303
+        },
+        "min": {
+          "name": "bedrock-samples-v1.27.0.20-preview-min.zip",
+          "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.27.0.20-preview/bedrock-samples-v1.27.0.20-preview-min.zip",
+          "size_bytes": 14964001,
+          "download_count": 75
+        }
+      }
+    },
     {
       "tag": "v1.26.70.26-preview",
       "name": "v1.26.70.26-preview",
@@ -14,13 +36,13 @@
           "name": "bedrock-samples-v1.26.70.26-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.26-preview/bedrock-samples-v1.26.70.26-preview-full.zip",
           "size_bytes": 188497910,
-          "download_count": 635
+          "download_count": 802
         },
         "min": {
           "name": "bedrock-samples-v1.26.70.26-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.26-preview/bedrock-samples-v1.26.70.26-preview-min.zip",
           "size_bytes": 14964300,
-          "download_count": 160
+          "download_count": 210
         }
       }
     },
@@ -36,13 +58,13 @@
           "name": "bedrock-samples-v1.26.70.24-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.24-preview/bedrock-samples-v1.26.70.24-preview-full.zip",
           "size_bytes": 188447760,
-          "download_count": 348
+          "download_count": 364
         },
         "min": {
           "name": "bedrock-samples-v1.26.70.24-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.24-preview/bedrock-samples-v1.26.70.24-preview-min.zip",
           "size_bytes": 14914150,
-          "download_count": 96
+          "download_count": 102
         }
       }
     },
@@ -58,13 +80,13 @@
           "name": "bedrock-samples-v1.26.70.23-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.23-preview/bedrock-samples-v1.26.70.23-preview-full.zip",
           "size_bytes": 180256760,
-          "download_count": 878
+          "download_count": 882
         },
         "min": {
           "name": "bedrock-samples-v1.26.70.23-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.23-preview/bedrock-samples-v1.26.70.23-preview-min.zip",
           "size_bytes": 14870121,
-          "download_count": 223
+          "download_count": 227
         }
       }
     },
@@ -80,13 +102,13 @@
           "name": "bedrock-samples-v1.26.70.22-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.22-preview/bedrock-samples-v1.26.70.22-preview-full.zip",
           "size_bytes": 178842786,
-          "download_count": 147
+          "download_count": 152
         },
         "min": {
           "name": "bedrock-samples-v1.26.70.22-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.22-preview/bedrock-samples-v1.26.70.22-preview-min.zip",
           "size_bytes": 14817435,
-          "download_count": 21
+          "download_count": 24
         }
       }
     },
@@ -102,13 +124,13 @@
           "name": "bedrock-samples-v1.26.70.21-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.21-preview/bedrock-samples-v1.26.70.21-preview-full.zip",
           "size_bytes": 175677903,
-          "download_count": 46
+          "download_count": 48
         },
         "min": {
           "name": "bedrock-samples-v1.26.70.21-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.21-preview/bedrock-samples-v1.26.70.21-preview-min.zip",
           "size_bytes": 14773670,
-          "download_count": 16
+          "download_count": 19
         }
       }
     },
@@ -124,13 +146,13 @@
           "name": "bedrock-samples-v1.26.70.20-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.20-preview/bedrock-samples-v1.26.70.20-preview-full.zip",
           "size_bytes": 172770354,
-          "download_count": 35
+          "download_count": 36
         },
         "min": {
           "name": "bedrock-samples-v1.26.70.20-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.20-preview/bedrock-samples-v1.26.70.20-preview-min.zip",
           "size_bytes": 14725537,
-          "download_count": 12
+          "download_count": 15
         }
       }
     },
@@ -146,13 +168,13 @@
           "name": "bedrock-samples-v1.26.60.5-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.5/bedrock-samples-v1.26.60.5-full.zip",
           "size_bytes": 169569258,
-          "download_count": 6618
+          "download_count": 7851
         },
         "min": {
           "name": "bedrock-samples-v1.26.60.5-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.5/bedrock-samples-v1.26.60.5-min.zip",
           "size_bytes": 14590018,
-          "download_count": 1628
+          "download_count": 1944
         }
       }
     },
@@ -168,7 +190,7 @@
           "name": "bedrock-samples-v1.26.60.30-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.30-preview/bedrock-samples-v1.26.60.30-preview-full.zip",
           "size_bytes": 169961030,
-          "download_count": 42003
+          "download_count": 45676
         },
         "min": {
           "name": "bedrock-samples-v1.26.60.30-preview-min.zip",
@@ -190,13 +212,13 @@
           "name": "bedrock-samples-v1.26.60.29-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.29-preview/bedrock-samples-v1.26.60.29-preview-full.zip",
           "size_bytes": 169848451,
-          "download_count": 1627
+          "download_count": 1635
         },
         "min": {
           "name": "bedrock-samples-v1.26.60.29-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.29-preview/bedrock-samples-v1.26.60.29-preview-min.zip",
           "size_bytes": 14589660,
-          "download_count": 310
+          "download_count": 316
         }
       }
     },
@@ -212,13 +234,13 @@
           "name": "bedrock-samples-v1.26.60.28-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.28-preview/bedrock-samples-v1.26.60.28-preview-full.zip",
           "size_bytes": 169552947,
-          "download_count": 643
+          "download_count": 646
         },
         "min": {
           "name": "bedrock-samples-v1.26.60.28-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.28-preview/bedrock-samples-v1.26.60.28-preview-min.zip",
           "size_bytes": 14575993,
-          "download_count": 141
+          "download_count": 143
         }
       }
     },
@@ -240,7 +262,7 @@
           "name": "bedrock-samples-v1.26.60.24-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.60.24-preview/bedrock-samples-v1.26.60.24-preview-min.zip",
           "size_bytes": 14547803,
-          "download_count": 117
+          "download_count": 118
         }
       }
     },
@@ -256,13 +278,13 @@
           "name": "bedrock-samples-v1.26.50.4-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.50.4/bedrock-samples-v1.26.50.4-full.zip",
           "size_bytes": 169385576,
-          "download_count": 16296
+          "download_count": 16557
         },
         "min": {
           "name": "bedrock-samples-v1.26.50.4-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.50.4/bedrock-samples-v1.26.50.4-min.zip",
           "size_bytes": 14408778,
-          "download_count": 1936
+          "download_count": 1950
         }
       }
     },
@@ -278,13 +300,13 @@
           "name": "bedrock-samples-v1.26.50.27-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.50.27-preview/bedrock-samples-v1.26.50.27-preview-full.zip",
           "size_bytes": 169306365,
-          "download_count": 1474
+          "download_count": 1485
         },
         "min": {
           "name": "bedrock-samples-v1.26.50.27-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.50.27-preview/bedrock-samples-v1.26.50.27-preview-min.zip",
           "size_bytes": 14329567,
-          "download_count": 288
+          "download_count": 295
         }
       }
     },
@@ -300,7 +322,7 @@
           "name": "bedrock-samples-v1.26.50.26-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.50.26-preview/bedrock-samples-v1.26.50.26-preview-full.zip",
           "size_bytes": 169306363,
-          "download_count": 422
+          "download_count": 423
         },
         "min": {
           "name": "bedrock-samples-v1.26.50.26-preview-min.zip",
@@ -322,7 +344,7 @@
           "name": "bedrock-samples-v1.26.50.25-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.50.25-preview/bedrock-samples-v1.26.50.25-preview-full.zip",
           "size_bytes": 156463815,
-          "download_count": 607
+          "download_count": 609
         },
         "min": {
           "name": "bedrock-samples-v1.26.50.25-preview-min.zip",
@@ -344,13 +366,13 @@
           "name": "bedrock-samples-v1.26.40.05-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.40.05/bedrock-samples-v1.26.40.05-full.zip",
           "size_bytes": 158098390,
-          "download_count": 4995
+          "download_count": 5003
         },
         "min": {
           "name": "bedrock-samples-v1.26.40.05-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.40.05/bedrock-samples-v1.26.40.05-min.zip",
           "size_bytes": 15765995,
-          "download_count": 1314
+          "download_count": 1321
         }
       }
     },
@@ -366,7 +388,7 @@
           "name": "bedrock-samples-v1.26.40.27-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.40.27-preview/bedrock-samples-v1.26.40.27-preview-full.zip",
           "size_bytes": 156630948,
-          "download_count": 3642
+          "download_count": 3645
         },
         "min": {
           "name": "bedrock-samples-v1.26.40.27-preview-min.zip",
@@ -410,13 +432,13 @@
           "name": "bedrock-samples-v1.26.30.5-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.30.5/bedrock-samples-v1.26.30.5-full.zip",
           "size_bytes": 153877715,
-          "download_count": 10577
+          "download_count": 10591
         },
         "min": {
           "name": "bedrock-samples-v1.26.30.5-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.30.5/bedrock-samples-v1.26.30.5-min.zip",
           "size_bytes": 14489889,
-          "download_count": 2746
+          "download_count": 2755
         }
       }
     },
@@ -432,13 +454,13 @@
           "name": "bedrock-samples-v1.26.40.22-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.40.22-preview/bedrock-samples-v1.26.40.22-preview-full.zip",
           "size_bytes": 154566328,
-          "download_count": 619
+          "download_count": 622
         },
         "min": {
           "name": "bedrock-samples-v1.26.40.22-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.40.22-preview/bedrock-samples-v1.26.40.22-preview-min.zip",
           "size_bytes": 14853859,
-          "download_count": 130
+          "download_count": 132
         }
       }
     },
@@ -476,13 +498,13 @@
           "name": "bedrock-samples-v1.26.30.32-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.30.32-preview/bedrock-samples-v1.26.30.32-preview-full.zip",
           "size_bytes": 154317831,
-          "download_count": 929
+          "download_count": 932
         },
         "min": {
           "name": "bedrock-samples-v1.26.30.32-preview-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.30.32-preview/bedrock-samples-v1.26.30.32-preview-min.zip",
           "size_bytes": 14500269,
-          "download_count": 180
+          "download_count": 181
         }
       }
     },
@@ -498,7 +520,7 @@
           "name": "bedrock-samples-v1.26.30.29-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.30.29-preview/bedrock-samples-v1.26.30.29-preview-full.zip",
           "size_bytes": 154295874,
-          "download_count": 513
+          "download_count": 515
         },
         "min": {
           "name": "bedrock-samples-v1.26.30.29-preview-min.zip",
@@ -564,13 +586,13 @@
           "name": "bedrock-samples-v1.26.20.4-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.20.4/bedrock-samples-v1.26.20.4-full.zip",
           "size_bytes": 145823307,
-          "download_count": 5023
+          "download_count": 5024
         },
         "min": {
           "name": "bedrock-samples-v1.26.20.4-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.20.4/bedrock-samples-v1.26.20.4-min.zip",
           "size_bytes": 13824517,
-          "download_count": 1206
+          "download_count": 1208
         }
       }
     },
@@ -586,7 +608,7 @@
           "name": "bedrock-samples-v1.26.30.25-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.30.25-preview/bedrock-samples-v1.26.30.25-preview-full.zip",
           "size_bytes": 147310616,
-          "download_count": 429
+          "download_count": 431
         },
         "min": {
           "name": "bedrock-samples-v1.26.30.25-preview-min.zip",
@@ -608,7 +630,7 @@
           "name": "bedrock-samples-v1.26.30.20-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.30.20-preview/bedrock-samples-v1.26.30.20-preview-full.zip",
           "size_bytes": 147233222,
-          "download_count": 629
+          "download_count": 630
         },
         "min": {
           "name": "bedrock-samples-v1.26.30.20-preview-min.zip",
@@ -674,7 +696,7 @@
           "name": "bedrock-samples-v1.26.20.22-preview-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.20.22-preview/bedrock-samples-v1.26.20.22-preview-full.zip",
           "size_bytes": 144135206,
-          "download_count": 480
+          "download_count": 481
         },
         "min": {
           "name": "bedrock-samples-v1.26.20.22-preview-min.zip",
@@ -696,7 +718,7 @@
           "name": "bedrock-samples-v1.26.20.26-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.20.26/bedrock-samples-v1.26.20.26-full.zip",
           "size_bytes": 143752655,
-          "download_count": 990
+          "download_count": 991
         },
         "min": {
           "name": "bedrock-samples-v1.26.20.26-min.zip",
@@ -718,13 +740,13 @@
           "name": "bedrock-samples-v1.26.10.4-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.10.4/bedrock-samples-v1.26.10.4-full.zip",
           "size_bytes": 143752655,
-          "download_count": 4612
+          "download_count": 4614
         },
         "min": {
           "name": "bedrock-samples-v1.26.10.4-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.10.4/bedrock-samples-v1.26.10.4-min.zip",
           "size_bytes": 13614783,
-          "download_count": 913
+          "download_count": 914
         }
       }
     },
@@ -862,13 +884,13 @@
           "name": "bedrock-samples-v1.26.0.2-full.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.0.2/bedrock-samples-v1.26.0.2-full.zip",
           "size_bytes": 146598124,
-          "download_count": 4000
+          "download_count": 4003
         },
         "min": {
           "name": "bedrock-samples-v1.26.0.2-min.zip",
           "url": "https://github.com/Mojang/bedrock-samples/releases/download/v1.26.0.2/bedrock-samples-v1.26.0.2-min.zip",
           "size_bytes": 20568614,
-          "download_count": 864
+          "download_count": 865
         }
       }
     },

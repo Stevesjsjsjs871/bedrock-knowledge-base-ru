@@ -1,6 +1,6 @@
 # Официальные ZIP-архивы Mojang Bedrock Samples по версиям
 
-> Индекс создан автоматически: 2026-11-30T17:23:17+00:00. Это каталог официальных релизов, а не зеркало ZIP-файлов.
+> Индекс создан автоматически: 2026-12-07T17:29:46+00:00. Это каталог официальных релизов, а не зеркало ZIP-файлов.
 
 Источник: [Mojang/bedrock-samples — Releases](https://github.com/Mojang/bedrock-samples/releases). Репозиторий содержит образцы ресурсов и контента Bedrock, а не полный исходный код игрового движка.
 
@@ -15,6 +15,7 @@
 
 | Версия / tag | Канал | Дата публикации | Full ZIP | Min ZIP | Релиз |
 |---|---|---|---|---|---|
+| [v1.27.0.20-preview](https://github.com/Mojang/bedrock-samples/releases/tag/v1.27.0.20-preview) | Preview | 2026-12-02 | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.27.0.20-preview/bedrock-samples-v1.27.0.20-preview-full.zip) | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.27.0.20-preview/bedrock-samples-v1.27.0.20-preview-min.zip) | [GitHub](https://github.com/Mojang/bedrock-samples/releases/tag/v1.27.0.20-preview) |
 | [v1.26.70.26-preview](https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.26-preview) | Preview | 2026-11-20 | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.26-preview/bedrock-samples-v1.26.70.26-preview-full.zip) | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.26-preview/bedrock-samples-v1.26.70.26-preview-min.zip) | [GitHub](https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.26-preview) |
 | [v1.26.70.24-preview](https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.24-preview) | Preview | 2026-11-16 | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.24-preview/bedrock-samples-v1.26.70.24-preview-full.zip) | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.24-preview/bedrock-samples-v1.26.70.24-preview-min.zip) | [GitHub](https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.24-preview) |
 | [v1.26.70.23-preview](https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.23-preview) | Preview | 2026-11-03 | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.23-preview/bedrock-samples-v1.26.70.23-preview-full.zip) | [ZIP](https://github.com/Mojang/bedrock-samples/releases/download/v1.26.70.23-preview/bedrock-samples-v1.26.70.23-preview-min.zip) | [GitHub](https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.23-preview) |
